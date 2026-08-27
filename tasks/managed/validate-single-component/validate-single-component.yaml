@@ -107,7 +107,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: validate-single-component
-      image: quay.io/konflux-ci/release-service-utils@sha256:cc50df93a8164f4fce80ee8b806abecc94693fab712d3c33bd54c0ad8cd34058
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:76a43ce51df0030d0e4e1e916c7557ce2339b852c68786de16e35da5aed2057f
       computeResources:
         limits:
           memory: 64Mi
